@@ -1,0 +1,18 @@
+# 🎬 Discord Letterboxd Bot
+
+Bot Discord qui publie automatiquement les films regardés sur Letterboxd,
+avec enrichissement TMDb (durée, genres, acteurs, note moyenne).
+
+## Fonctionnalités
+- Suivi de comptes Letterboxd via RSS
+- Commandes Discord :
+  - `!follow <username>`
+  - `!unfollow`
+  - `!list`
+- Embed enrichi (TMDb)
+- Cache TMDb
+- Salon dédié configurable
+
+## Installation
+```bash
+npm install
