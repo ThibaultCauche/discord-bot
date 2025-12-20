@@ -16,3 +16,12 @@ avec enrichissement TMDb (durée, genres, acteurs, note moyenne).
 ## Installation
 ```bash
 npm install
+
+## Configuration (.env)
+DISCORD_TOKEN=xxxx
+FILM_CHANNEL_ID=xxxx
+TMDB_API_KEY=xxxx
+CHECK_INTERVAL_MIN=1
+
+## Lancement
+node index.js
