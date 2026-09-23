@@ -13,15 +13,23 @@ avec enrichissement TMDb (durée, genres, acteurs, note moyenne).
 - Cache TMDb
 - Salon dédié configurable
 
+## Stack
+Node.js, discord.js, RSS (Letterboxd), API TMDb, SQLite (`bot.db`)
+
 ## Installation
 ```bash
 npm install
+```
 
 ## Configuration (.env)
+```
 DISCORD_TOKEN=xxxx
 FILM_CHANNEL_ID=xxxx
 TMDB_API_KEY=xxxx
 CHECK_INTERVAL_MIN=1
+```
 
 ## Lancement
+```bash
 node index.js
+```
