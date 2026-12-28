@@ -1,0 +1,20 @@
+# bot_de_con — à coller dans TrueNAS : Apps > Discover Apps > ⋮ > Install via YAML
+# Remplace TON_POOL par le nom de ton pool (le dossier doit contenir le code, le .env et bot.db).
+services:
+  bot_de_con:
+    image: node:22-bookworm-slim
+    container_name: bot_de_con
+    working_dir: /app
+    volumes:
+      - /mnt/TON_POOL/apps/bot_de_con:/app
+    environment:
+      - TZ=Europe/Paris
+      - NODE_ENV=production
+    # Installe les dépendances pour Linux au démarrage, puis lance le bot
+    command: sh -c "npm ci --omit=dev --no-audit --no-fund && exec node index.js"
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "3"
